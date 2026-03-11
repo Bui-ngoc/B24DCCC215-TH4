@@ -51,20 +51,19 @@
 	// 	],
 	// },
 
-
-
 	// bài tập trên lớp
 	{
-    path: '/todo-list',
-    name: 'TodoList',
-    component: './todoList',
-    icon: 'UnorderedListOutlined',
-},
-{
-    path: '/game-snn',
-    name: 'GameSNN',
-    component: './gameSNN',
-    icon: 'SmileOutlined',},
+		path: '/todo-list',
+		name: 'TodoList',
+		component: './todoList',
+		icon: 'UnorderedListOutlined',
+	},
+	{
+		path: '/game-snn',
+		name: 'GameSNN',
+		component: './gameSNN',
+		icon: 'SmileOutlined',
+	},
 	// QUẢN LÝ NHÂN VIÊN, DỊCH VỤ, LỊCH HẸN
 	{
 		name: 'QuanLy',
@@ -88,6 +87,18 @@
 				path: 'lich-hen',
 				component: './lichhen',
 				icon: 'CalendarOutlined',
+			},
+			{
+				name: 'DanhGia',
+				path: 'danh-gia',
+				component: './DanhGia',
+				icon: 'StarOutlined',
+			},
+			{
+				name: 'ThongKe',
+				path: 'thong-ke',
+				component: './ThongKe',
+				icon: 'BarChartOutlined',
 			},
 		],
 	},
