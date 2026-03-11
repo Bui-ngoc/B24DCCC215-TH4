@@ -51,6 +51,47 @@
 	// 	],
 	// },
 
+
+
+	// bài tập trên lớp
+	{
+    path: '/todo-list',
+    name: 'TodoList',
+    component: './todoList',
+    icon: 'UnorderedListOutlined',
+},
+{
+    path: '/game-snn',
+    name: 'GameSNN',
+    component: './gameSNN',
+    icon: 'SmileOutlined',},
+	// QUẢN LÝ NHÂN VIÊN, DỊCH VỤ, LỊCH HẸN
+	{
+		name: 'QuanLy',
+		path: '/quan-ly',
+		icon: 'TeamOutlined',
+		routes: [
+			{
+				name: 'NhanVien',
+				path: 'nhan-vien',
+				component: './nhanvien',
+				icon: 'UserOutlined',
+			},
+			{
+				name: 'DichVu',
+				path: 'dich-vu',
+				component: './dichvu',
+				icon: 'AppstoreOutlined',
+			},
+			{
+				name: 'LichHen',
+				path: 'lich-hen',
+				component: './lichhen',
+				icon: 'CalendarOutlined',
+			},
+		],
+	},
+
 	{
 		path: '/notification',
 		routes: [
