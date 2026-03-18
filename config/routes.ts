@@ -64,9 +64,9 @@
 		component: './gameSNN',
 		icon: 'SmileOutlined',
 	},
-	// QUẢN LÝ NHÂN VIÊN, DỊCH VỤ, LỊCH HẸN
+	// QUẢN LÝ NHÂN VIÊN, DỊCH VỤ, LỊCH HẸN - TH3
 	{
-		name: 'QuanLy',
+		name: 'Quản Lý -TH3',
 		path: '/quan-ly',
 		icon: 'TeamOutlined',
 		routes: [
@@ -102,6 +102,27 @@
 			},
 		],
 	},
+	// QUẢN LÝ SỔ VĂN BẰNG TỐT NGHIỆP - TH4
+	{
+		name: 'Quản lý văn bằng',
+		path: '/quan-ly-van-bang',
+		icon: 'BookOutlined',
+		routes: [
+			{
+				name: 'Sổ văn bằng',
+				path: 'so-van-bang',
+				component: './QuanLySoVanBang',
+				icon: 'ProfileOutlined',
+			},
+			{
+				name: 'Quyết định tốt nghiệp',
+				path: 'quyet-dinh-tot-nghiep',
+				component: './quyetdinhtotnghiep',
+				icon: 'FileTextOutlined',
+			},
+		],
+	},
+	
 
 	{
 		path: '/notification',
